@@ -4,7 +4,7 @@
 <h2> 
   <p align="center">
       Hi there 👋 I am 
-      <a href="https://github.com/enesmrcn">
+      <a href="https://enesmercan.com" target="_blank">
       ENES MERCAN
       </a>
   </p>
