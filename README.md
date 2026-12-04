@@ -14,8 +14,9 @@
 
 <h3> 👨🏻‍💻 &nbsp;About Me </h3>
 
-- 🎓 &nbsp; Studying Electrical-Electronics Engineering (MSc) - Senior Student
-- 💼 &nbsp; Spacecraft Electronics Design Engineer at <a href="https://ferganispace.com/en/" target="_blank"> Fergani Space Tech </a>
+- 💼 &nbsp; Hardware Verification Engineer at <a href="https://www.reflexaerospace.com/" target="_blank"> Reflex Aerospace GmbH </a>
+- 💼 &nbsp; Ex-Spacecraft Electronics Design Engineer at <a href="https://ferganispace.com/en/" target="_blank"> Fergani Space Tech </a>
+- 🎓 &nbsp; Studied Electrical-Electronics Engineering (BSc)
 - ⚡ &nbsp; Learning more about Space-Grade Electronic Design
 
 <h2> 
@@ -27,6 +28,7 @@
 
 <h3> 🚀 &nbsp;Satellites I Sent to Orbit </h3>
 
+- 🛰️ &nbsp; FGN-100-D4 is a Micro-Satellite for our Navigation Constellation launched in 2026
 - 🛰️ &nbsp; FGN-100-D3 is a Micro-Satellite for our Navigation Constellation launched in 2026
 - 🚀 &nbsp; FGN-10-D01 is a Cube-Satellite for demonstration launched in 2025
 - 🚀 &nbsp; FGN-TUG-S01 is an Orbital Transfer Vehicle launched in 2025
